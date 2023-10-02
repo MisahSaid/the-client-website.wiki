@@ -68,11 +68,6 @@ Is het onderdeel van een groter system of website? Is er een koppeling naar een 
 Het zal dienen als een denkoefening om te begrijpen hoe ze de complete website effectiever kunnen aanpakken. Bovendien zal het als basis dienen voor toekomstige opdrachten die aan andere studenten worden toegewezen.
 
 
-**FEEDBACK MARC NA BESPREKEN DEBRIEFING**
-We hadden een video call ingepland om de debriefing te bespreken. Hieruit kwam dat het idee, userstories goed gekeurd is. Wel zou hij het nog leuker vinden om het nog hipper te maken. Ik had het namelijk best wel netjes gehouden i.v.m. dat het een bibliotheek website is. En dus rekening wilde houden met een verkeerd beeld van de bieb. Want het "saaie" van een bieb daar willen ze juist van af. 
-
-Voor mij is het juist leuk maar ook een extra uitdaging. Ik ga nu verder kijken, hoe kan ik het design aanpassen om het hipper te maken maar ook dat ik het nog kan realiseren. 
-
 ### Ontwerpen
 
 ### Bouwen
