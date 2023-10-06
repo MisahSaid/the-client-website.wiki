@@ -72,6 +72,9 @@ We hadden een video call ingepland om de debriefing te bespreken. Hieruit kwam d
 
 Voor mij is het juist leuk maar ook een extra uitdaging. Ik ga nu verder kijken, hoe kan ik het design aanpassen om het hipper te maken maar ook dat ik het nog kan realiseren. 
 
+<img width="592" alt="Screenshot 2023-10-06 at 09 25 07" src="https://github.com/MisahSaid/the-client-website/assets/144008464/2c062e55-b85e-4e37-bdde-471cd12fa16d">
+^ in de afbeelding kun je mijn new design zien (mobile first)
+
 ## Ontwerpen
 
 ## Bouwen
