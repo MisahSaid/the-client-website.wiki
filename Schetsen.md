@@ -1,5 +1,0 @@
-![IMG_3936](https://github.com/MisahSaid/the-client-website/assets/144008464/f6313ba3-db0a-4f09-83b1-21fe092570ae)
-![IMG_3935](https://github.com/MisahSaid/the-client-website/assets/144008464/2a2e89cc-9276-4dd2-969f-7f22cc893f3c)
-![IMG_3934](https://github.com/MisahSaid/the-client-website/assets/144008464/aaf20aff-55ba-4cc9-ba4f-c8bfbd034c6a)
-![IMG_3933](https://github.com/MisahSaid/the-client-website/assets/144008464/eb4b9a50-86bb-4fbc-abdb-6b2d2e9b7989)
-![IMG_3932](https://github.com/MisahSaid/the-client-website/assets/144008464/e2cf0b55-84f2-486c-8932-42ca7daac7bc)
